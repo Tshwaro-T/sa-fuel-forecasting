@@ -1,0 +1,39 @@
+{
+  "champion_model": "xgboost",
+  "serving_model": "xgboost",
+  "feature_cols": [
+    "brent_lag1",
+    "usdzar_lag1",
+    "zar_per_bbl_lag1",
+    "brent_mom_pct_lag1",
+    "usdzar_mom_pct_lag1",
+    "zar_per_bbl_diff_lag1",
+    "brent_roll3_mean",
+    "usdzar_roll3_mean",
+    "zar_per_bbl_roll3_mean",
+    "zar_per_bbl_roll6_mean",
+    "brent_volatility_lag1",
+    "usdzar_volatility_lag1",
+    "zar_per_bbl_roll3_std",
+    "fuel_change_lag1",
+    "month_sin",
+    "month_cos"
+  ],
+  "target_col": "petrol_95_inland_change_cents",
+  "metrics": {
+    "baseline": {
+      "cv_rmse": 91.43760934605083,
+      "cv_mae": 72.88000000000001
+    },
+    "prophet": {
+      "cv_rmse": 410.75035743586596,
+      "cv_mae": 356.76960464096226
+    },
+    "xgboost": {
+      "cv_rmse": 77.03139532811376,
+      "cv_mae": 61.13265182121595
+    }
+  },
+  "trained_rows": 90,
+  "last_training_date": "2026-12-01"
+}

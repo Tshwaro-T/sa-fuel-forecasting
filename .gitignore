@@ -19,8 +19,8 @@ mlflow.db
 
 # Trained local model binaries (optional: keep folder, ignore large artifacts)
 models/*.pkl
-models/*.json
-models/*.joblib
+# models/*.json
+# models/*.joblib
 
 # OS & Editor files
 .DS_Store
