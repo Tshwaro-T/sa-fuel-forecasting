@@ -1,4 +1,5 @@
 import os
+import re
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
@@ -8,18 +9,15 @@ load_dotenv()
 
 
 def get_database_url() -> str:
-    """Fetch DATABASE_URL from environment and enforce the psycopg2 driver."""
+    """Fetch DATABASE_URL from environment and explicitly enforce the psycopg2 driver."""
     url = os.getenv("DATABASE_URL")
     if not url:
         raise ValueError(
             "DATABASE_URL is not set. Check your .env file or GitHub Secrets."
         )
     url = url.strip().strip('"').strip("'")
-    # Normalize prefixes so SQLAlchemy always uses psycopg2-binary
-    if url.startswith("postgres://"):
-        url = url.replace("postgres://", "postgresql://", 1)
-    elif url.startswith("postgresql+psycopg://"):
-        url = url.replace("postgresql+psycopg://", "postgresql://", 1)
+    # Force postgresql+psycopg2:// regardless of whether the secret uses postgres://, postgresql://, or postgresql+psycopg://
+    url = re.sub(r"^postgres(?:ql)?(?:\+\w+)?://", "postgresql+psycopg2://", url)
     return url
 
 
