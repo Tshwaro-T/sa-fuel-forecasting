@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (NEVER commit .env!)
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# MLflow local tracking artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Trained local model binaries (optional: keep folder, ignore large artifacts)
+models/*.pkl
+models/*.json
+models/*.joblib
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
