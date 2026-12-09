@@ -80,7 +80,7 @@ sa-fuel-forecasting/
 
 ```bash
 # 1. Clone and enter the repository
-git clone [https://github.com/YOUR_USERNAME/sa-fuel-forecasting.git](https://github.com/YOUR_USERNAME/sa-fuel-forecasting.git)
+git clone [https://github.com/Tshwaro-T/sa-fuel-forecasting.git](https://github.com/Tshwaro-T/sa-fuel-forecasting.git)
 cd sa-fuel-forecasting
 
 # 2. Create and activate Python 3.11 virtual environment
