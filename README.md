@@ -2,8 +2,8 @@
 
 An end-to-end **MLOps & Time-Series Forecasting** system that predicts next-month South African **Petrol 95 (Inland)** price adjustments (in cents/liter) and explains whether **Brent Crude Oil** or the **USD/ZAR exchange rate** drove the change using **SHAP**.
 
-- **Live Interactive Dashboard:** `https://YOUR-LIVE-DASHBOARD-URL.streamlit.app`
-- **Live FastAPI Swagger Docs:** `https://YOUR-LIVE-API-URL/docs`
+- **Live Interactive Dashboard:** `https://sa-fuel-forecasting-mha6p65vwqkuutfqodblyt.streamlit.app/`
+- **Live FastAPI Swagger Docs:** `https://sa-fuel-api.braveplant-e13cff59.southafricanorth.azurecontainerapps.io/docs`
 
 ---
 
